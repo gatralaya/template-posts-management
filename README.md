@@ -1,3 +1,3 @@
-# template-crm
+# template-posts-management
 
-Template repository for the crm use case.
+Template repository for the posts-management use case.
